@@ -1,6 +1,6 @@
 "use client";
 
-import { motion } from "framer-motion";
+import { motion, useReducedMotion } from "framer-motion";
 import React, { FC } from "react";
 import { nasalization } from "@/app/fonts";
 import { skillsData } from "@/constant";
@@ -23,6 +23,26 @@ interface MarqueeProps {
 }
 
 const Marquee: FC<MarqueeProps> = ({ skills, direction }) => {
+  // With "reduce motion" switched on in the OS (common on office PCs) the
+  // scrolling is stopped, so show every skill once in a wrapped row
+  // instead of a frozen strip that hides half of them off-screen.
+  const reduceMotion = useReducedMotion();
+  if (reduceMotion) {
+    return (
+      <div className="my-2 py-2 flex flex-wrap justify-center gap-x-8 gap-y-4">
+        {skills.map((skill) => (
+          <SkillCard
+            key={skill.title}
+            title={skill.title}
+            color={skill.color || "#ffffff"}
+            Icon={skill.logoComponent}
+            className="flex-shrink-0"
+          />
+        ))}
+      </div>
+    );
+  }
+
   const tripled = [...skills, ...skills, ...skills];
 
   return (

@@ -16,8 +16,8 @@ const pillars = [
   },
   {
     icon: LuUsers,
-    title: "Proven Leadership",
-    body: "Led a 4-person team from initial project requirements to presenting our first-author research paper at an international IEEE conference.",
+    title: "Team Coordination",
+    body: "Coordinated a 4-person university team from first requirements to a first-author paper presented at an IEEE conference, and acted as Scrum Master during my internship.",
   },
   {
     icon: LuAward,
