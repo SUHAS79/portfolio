@@ -11,8 +11,8 @@ export const selfData = {
   },
   email: "suhasu710@gmail.com",
   // Served from /public so the link never depends on GitHub raw.
-  // To update the CV: replace public/Suhas_Umesh_German_CV.pdf and push.
-  resume: "/Suhas_Umesh_German_CV.pdf",
+  // To update the CV: replace public/Suhas_Umesh_CV.pdf and push.
+  resume: "/Suhas_Umesh_CV.pdf",
   availability:
     "Open to Werkstudent and internship roles in Germany — 20 h/week during semester. Student visa already in place; no sponsorship required.",
   roles: [
